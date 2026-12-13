@@ -1,0 +1,215 @@
+{
+  "shape": [
+    14980,
+    15
+  ],
+  "n_missing": 0,
+  "n_duplicate_rows": 0,
+  "class_balance": {
+    "open(0)": 0.5512016021361815,
+    "closed(1)": 0.4487983978638184
+  },
+  "duration_s": 117.03125,
+  "corrupt_rows": [
+    898,
+    10386,
+    11509,
+    13179
+  ],
+  "corrupt_threshold_sensitivity": {
+    "300": 4,
+    "500": 4,
+    "1000": 4,
+    "2000": 4,
+    "5000": 3
+  },
+  "raw_max_per_channel": {
+    "AF3": 309231.0,
+    "F7": 7805.0,
+    "F3": 6881.0,
+    "FC5": 642564.0,
+    "T7": 6474.0,
+    "P": 362564.0,
+    "O1": 567179.0,
+    "O2": 7264.0,
+    "P8": 265641.0,
+    "T8": 6674.0,
+    "FC6": 6823.0,
+    "F4": 7003.0,
+    "F8": 152308.0,
+    "AF4": 715897.0
+  },
+  "clean_range_per_channel": {
+    "AF3": [
+      4197.95,
+      4504.1
+    ],
+    "F7": [
+      3905.64,
+      4156.92
+    ],
+    "F3": [
+      4197.44,
+      4386.15
+    ],
+    "FC5": [
+      4058.46,
+      4250.26
+    ],
+    "T7": [
+      4304.62,
+      4463.59
+    ],
+    "P": [
+      4566.15,
+      4756.92
+    ],
+    "O1": [
+      4026.15,
+      4178.46
+    ],
+    "O2": [
+      4567.18,
+      4731.79
+    ],
+    "P8": [
+      4147.69,
+      4320.0
+    ],
+    "T8": [
+      4152.82,
+      4362.56
+    ],
+    "FC6": [
+      4100.0,
+      4332.31
+    ],
+    "F4": [
+      4201.03,
+      4397.95
+    ],
+    "F8": [
+      4443.08,
+      4833.85
+    ],
+    "AF4": [
+      4205.64,
+      4573.33
+    ]
+  },
+  "n_segments": 24,
+  "segment_median_len_s": {
+    "open": 4.6484375,
+    "closed": 2.96484375
+  },
+  "segment_len_range_s": [
+    0.1640625,
+    18.7578125
+  ],
+  "label_persistence_P(y_t=y_t+1)": 0.9984645169904534,
+  "lag1_autocorr_median_levels": 0.976644342753299,
+  "lag1_autocorr_median_diffs": 0.2769770623613729,
+  "mean_abs_offdiag_corr_levels": 0.5524822733326251,
+  "mean_abs_offdiag_corr_diffs": 0.3507617025815011,
+  "spectral_windows": {
+    "n": 100,
+    "n_closed": 45,
+    "segments_used": 19,
+    "segments_dropped_shorter_than_1s": 5
+  },
+  "spectral_segment_counts": {
+    "closed": 7,
+    "open": 12
+  },
+  "n_sig_q<0.05": 0,
+  "n_tests": 70,
+  "sig_by_band": {},
+  "top_features": [
+    {
+      "channel": "P",
+      "band": "gamma",
+      "auc_closed_gt_open": 0.2024,
+      "p": 0.0358,
+      "delta_dB": -0.9162,
+      "q_bh": 0.7755
+    },
+    {
+      "channel": "AF4",
+      "band": "gamma",
+      "auc_closed_gt_open": 0.25,
+      "p": 0.0831,
+      "delta_dB": -1.2155,
+      "q_bh": 0.7755
+    },
+    {
+      "channel": "T8",
+      "band": "gamma",
+      "auc_closed_gt_open": 0.2738,
+      "p": 0.1198,
+      "delta_dB": -1.0229,
+      "q_bh": 0.7755
+    },
+    {
+      "channel": "O2",
+      "band": "delta",
+      "auc_closed_gt_open": 0.7262,
+      "p": 0.1198,
+      "delta_dB": 1.6236,
+      "q_bh": 0.7755
+    },
+    {
+      "channel": "P8",
+      "band": "delta",
+      "auc_closed_gt_open": 0.7143,
+      "p": 0.1422,
+      "delta_dB": 2.2406,
+      "q_bh": 0.7755
+    },
+    {
+      "channel": "T8",
+      "band": "delta",
+      "auc_closed_gt_open": 0.7143,
+      "p": 0.1422,
+      "delta_dB": 2.3592,
+      "q_bh": 0.7755
+    },
+    {
+      "channel": "AF3",
+      "band": "gamma",
+      "auc_closed_gt_open": 0.7143,
+      "p": 0.1422,
+      "delta_dB": 1.0421,
+      "q_bh": 0.7755
+    },
+    {
+      "channel": "F7",
+      "band": "gamma",
+      "auc_closed_gt_open": 0.7024,
+      "p": 0.1673,
+      "delta_dB": 0.9155,
+      "q_bh": 0.7755
+    }
+  ],
+  "peri_event_n": {
+    "open_to_closed": 6,
+    "closed_to_open": 7
+  },
+  "alpha_dB_post_minus_pre_open_closed": 0.3080936886872155,
+  "alpha_dB_post_minus_pre_closed_open": 0.11971742311334083,
+  "alpha_delta_dB_by_channel": {
+    "AF3": -0.99,
+    "F7": -0.71,
+    "F3": -1.84,
+    "FC5": -1.06,
+    "T7": -0.03,
+    "P": -0.07,
+    "O1": -1.03,
+    "O2": -0.95,
+    "P8": 0.16,
+    "T8": -0.48,
+    "FC6": -0.95,
+    "F4": -1.8,
+    "F8": -0.89,
+    "AF4": -1.07
+  }
+}
