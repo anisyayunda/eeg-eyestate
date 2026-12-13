@@ -16,10 +16,7 @@
 
 \title{When 96\% Accuracy Means Nothing: A Leakage-Aware Exploration of the Emotiv EPOC Eye-State EEG Dataset and an Open Audit Tool}
 
-\author{\IEEEauthorblockN{Your Name}
-\IEEEauthorblockA{\textit{Department / Institution}\\
-City, Country \\
-your.email@example.com}}
+\author{\IEEEauthorblockN{Anisya Ayunda O.\textsuperscript{a}, Dea Nurfarisa\textsuperscript{b}, and Hartyas Alfina R.\textsuperscript{c}} \IEEEauthorblockA{\textit{Department of Mathematics, Institut Teknologi Sepuluh Nopember}\ Surabaya, Indonesia \ \textsuperscript{a}anisyayunda@gmail.com, \textsuperscript{b}deanurfarisaa@gmail.com, \textsuperscript{c}harrrtyas@gmail.com}}
 
 \maketitle
 
@@ -36,7 +33,7 @@ Detecting whether a person's eyes are open or closed from scalp EEG is a long-st
 
 Such numbers deserve scrutiny. Physiological time series are autocorrelated, and when a recording consists of a few long blocks of constant label, a random train/test split places near-duplicate neighbouring samples in both partitions. The resulting estimate measures memorisation of the recording rather than generalisation, a failure mode documented for data with temporal, spatial or hierarchical structure \cite{roberts2017,kapoor2023}. Small samples additionally make error bars large \cite{varoquaux2018}.
 
-We therefore ask: (i) what is the quality and structure of this dataset; (ii) is there a statistically supportable relation between EEG features and eye state; (iii) how much of the headline accuracy survives leakage-aware validation; and (iv) what reusable insight, tool or service follows? Our contributions are: a data-quality and structure audit; a segment-level spectral analysis that avoids pseudo-replication; a quantified leakage gap with a permutation null; an open-source repository\footnote{Code: \url{https://github.com/USERNAME/eeg-eyestate-analysis} (replace with the final repository link).} and a command-line audit tool.
+We therefore ask: (i) what is the quality and structure of this dataset; (ii) is there a statistically supportable relation between EEG features and eye state; (iii) how much of the headline accuracy survives leakage-aware validation; and (iv) what reusable insight, tool or service follows? Our contributions are: a data-quality and structure audit; a segment-level spectral analysis that avoids pseudo-replication; a quantified leakage gap with a permutation null; an open-source repository\footnote{Code: \url{https://github.com/anisyayunda/eeg-eyestate}} and a command-line audit tool.
 
 \section{Data Description}
 \textbf{Source and acquisition.} The Kaggle file \texttt{eeg-headset-01.csv} has 14,980 rows and 15 columns and matches the dimensions of the UCI ``EEG Eye State'' set \cite{rosler2013}. EEG was recorded continuously with an Emotiv EPOC headset \cite{duvinage2013} (14 electrodes: AF3, F7, F3, FC5, T7, P7, O1, O2, P8, T8, FC6, F4, F8, AF4). According to the UCI documentation the recording lasts about 117~s, implying a rate of $\approx$128~Hz, which we assume throughout because the CSV carries no time stamp. The binary label \texttt{eye\_state} (0 = open, 1 = closed) was added afterwards from video annotation; the exact label latency is unknown. The sixth column is called \texttt{P} in the file; we treat it as P7.
